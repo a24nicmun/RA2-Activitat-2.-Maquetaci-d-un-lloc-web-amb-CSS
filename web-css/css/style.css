@@ -1,0 +1,206 @@
+/* =========================================================
+   Rutes Verdes — Full d'estils
+   Alumne/a: Nicolas Oleg
+
+   Reprodueix el disseny de la carpeta "referencia" només amb CSS.
+   La captura "cotes" indica les mides de cada caixa.
+   No modifiquis l'estructura de index.html.
+   ========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #f2f2f2;
+  color: #333333;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-wrap: break-word;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.capcalera {
+  height: 80px;
+  padding: 0 40px;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  margin: 0;
+  color: #2f6b47;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.menu {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.menu a {
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: #333333;
+  text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+  background-color: #2f6b47;
+  color: #ffffff;
+}
+
+.menu a:focus-visible {
+  outline: 2px solid #1d4430;
+  outline-offset: 2px;
+}
+
+.banner {
+  padding: 60px 20px;
+  background-color: #2f6b47;
+  color: #ffffff;
+  text-align: center;
+}
+
+.banner h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+.banner p {
+  margin: 10px 0 0;
+  font-size: 1.25rem;
+}
+
+.contingut {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.contingut h2 {
+  margin: 0 0 30px;
+  font-size: 1.875rem;
+  text-align: center;
+}
+
+.targetes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.targeta {
+  padding: 20px;
+  border: 1px solid #cccccc;
+  border-radius: 10px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.targeta img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.targeta h3 {
+  margin: 15px 0 10px;
+  color: #2f6b47;
+  font-size: 1.375rem;
+}
+
+.targeta p {
+  margin: 0;
+}
+
+.peu {
+  padding: 20px 40px;
+  background-color: #333333;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.peu p {
+  margin: 0;
+}
+
+@media (max-width: 800px) {
+  .targetes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .capcalera {
+    height: auto;
+    padding: 20px;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .menu {
+    width: 100%;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .menu a {
+    padding: 8px 12px;
+  }
+
+  .banner {
+    padding: 40px 20px;
+  }
+
+  .banner h1 {
+    font-size: 1.875rem;
+  }
+
+  .banner p {
+    font-size: 1.125rem;
+  }
+
+  .contingut {
+    padding: 30px 20px;
+  }
+
+  .contingut h2 {
+    font-size: 1.625rem;
+  }
+
+  .targetes {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .peu {
+    padding: 20px;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
